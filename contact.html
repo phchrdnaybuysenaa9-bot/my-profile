@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicol Rider - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Nicol Rider</a>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Contact</h1>
+        <p>หากมีข้อสงสัยหรือต้องการติดต่องาน สามารถกรอกแบบฟอร์มด้านล่าง หรือใช้ข้อมูลติดต่อเหล่านี้:</p>
+
+        <div class="contact-form">
+            <div class="contact-info">
+                <h3>Phone</h3>
+                <p>123-456-7890</p>
+                <h3>Email</h3>
+                <p><a href="mailto:info@mysite.com">info@mysite.com</a></p>
+            </div>
+
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="first-name">First Name *</label>
+                    <input type="text" id="first-name" name="first-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="last-name">Last Name *</label>
+                    <input type="text" id="last-name" name="last-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+                <div class="form-group" style="grid-column: 1 / -1;">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"></textarea>
+                </div>
+                <button type="submit" class="submit-btn" style="grid-column: 1 / -1;">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

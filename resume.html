@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodcharadanai - Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* สไตล์เฉพาะหน้านี้ */
+        .about-section {
+            display: flex;
+            gap: 50px;
+            align-items: flex-start;
+            padding: 40px 0;
+        }
+        /* ... (คงสไตล์เดิมสำหรับ about-section, profile-photo, profile-details, info-grid) ... */
+        .profile-photo {
+            flex-shrink: 0;
+            width: 300px;
+            height: 300px;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: var(--shadow-light);
+        }
+
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .profile-details {
+            flex-grow: 1;
+        }
+
+        .profile-details h2 {
+            font-size: 2rem;
+            margin-bottom: 5px;
+            color: var(--text-color);
+            border-bottom: none;
+        }
+
+        .profile-details .title {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px 30px;
+            margin-top: 20px;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .info-item .label {
+            font-weight: 600;
+            color: var(--primary-color);
+            min-width: 80px;
+        }
+
+        .info-item .value {
+            color: var(--text-color);
+            font-weight: 400;
+        }
+
+        .intro-text {
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-section {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+            .profile-photo {
+                width: 250px;
+                height: 250px;
+            }
+            .profile-details {
+                text-align: center;
+            }
+            .info-grid {
+                grid-template-columns: 1fr;
+                text-align: left;
+            }
+            .info-item {
+                 justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Prodcharadanai</a>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Resume</h1>
+
+        <div class="intro-text">
+            <p>
+                สวัสดีครับ ผมชื่อ นายพชรดนัย บุญเสนาะ มีความสนใจในด้านการเขียนโปรแกรมเเละพัฒนาระบบ เข้ากับคนอื่นได้ง่าย เป็นคนขี้อาย พูดน้อย ชอบเรียนรู้ และยินดีที่ได้รู้จักทุกคน หวังว่าเราจะได้พูดคุยและแลกเปลี่ยนความคิดเห็นกันนะครับ
+            </p>
+        </div>
+
+        <div class="about-section">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/300x300/e9ecef/333333?text=Profile+Pic" alt="รูปโปรไฟล์ นายพชรดนัย">
+            </div>
+
+            <div class="profile-details">
+                <h2>นายพชรดนัย บุญเสนาะ</h2>
+                <span class="title">นักพัฒนาเว็บไซต์ / โปรแกรมเมอร์</span>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="label">ชื่อ :</span>
+                        <span class="value">นายพชรดนัย บุญเสนาะ</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">อีเมล :</span>
+                        <span class="value">phchrdnaybuysenaa9@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">เพศ :</span>
+                        <span class="value">ชาย</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">ศาสนา :</span>
+                        <span class="value">พุทธ</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">วันเดือนปีเกิด :</span>
+                        <span class="value">9 ตุลาคม พ.ศ. 2547</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">สัญชาติ :</span>
+                        <span class="value">ไทย</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">เบอร์โทร :</span>
+                        <span class="value">0812786079</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="skills-container">
+            <h2 class="skills-title">ทักษะด้านคอมพิวเตอร์</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-percent">50%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="width: 50%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">PHP</span>
+                        <span class="skill-percent">50%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="width: 50%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-percent">40%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="width: 40%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">FIGMA</span>
+                        <span class="skill-percent">50%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="width: 50%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JAVASCRIPT</span>
+                        <span class="skill-percent">30%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="width: 30%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">MYSQL</span>
+                        <span class="skill-percent">55%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="width: 55%;"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
